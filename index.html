@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>PowerFit Fitness Club</title>
+
+<style>
+    body {
+        margin: 0;
+        font-family: Arial, sans-serif;
+        background: #f3f9ff;
+    }
+
+    header {
+        text-align: center;
+        padding: 25px;
+        background: #0c3b83;
+        color: white;
+    }
+
+    nav {
+        text-align: center;
+        background: #bcd8ff;
+        padding: 10px;
+    }
+
+    nav a {
+        color: #0c3b83;
+        text-decoration: none;
+        margin: 0 15px;
+        font-weight: bold;
+    }
+
+    nav a:hover {
+        text-decoration: underline;
+    }
+
+    main {
+        padding: 20px;
+        max-width: 1100px;
+        margin: auto;
+    }
+
+    section {
+        background: white;
+        padding: 20px;
+        border-radius: 8px;
+        border: 1px solid #96c1ff;
+        margin-bottom: 40px;
+    }
+
+    h2 {
+        color: #0c3b83;
+        margin-top: 0;
+    }
+
+    /* Class Schedule Table */
+    table {
+        width: 100%;
+        border-collapse: collapse;
+        color: #0c3b83;
+    }
+
+    table, th, td {
+        border: 1px solid #96c1ff;
+        padding: 10px;
+        text-align: center;
+    }
+
+    /* Trainer Profiles */
+    .trainer {
+        border-bottom: 1px solid #96c1ff;
+        padding: 10px 0;
+    }
+
+    .trainer:last-child {
+        border-bottom: none;
+    }
+
+    .trainer-box {
+        width: 100%;
+        height: 130px;
+        background: #e0efff;
+        border-radius: 6px;
+        border: 1px solid #96c1ff;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        color: #0c3b83;
+        margin-bottom: 5px;
+    }
+
+    /* Membership Plans */
+    .plan {
+        border-bottom: 1px solid #96c1ff;
+        padding: 10px 0;
+    }
+
+    .plan:last-child {
+        border-bottom: none;
+    }
+
+    .price {
+        float: right;
+        font-weight: bold;
+        color: #0c3b83;
+    }
+
+    /* Blog Box */
+    .blog-box {
+        background: #e9f3ff;
+        border: 1px solid #96c1ff;
+        padding: 15px;
+        border-radius: 6px;
+        margin-bottom: 10px;
+    }
+
+    footer {
+        text-align: center;
+        padding: 15px;
+        background: #0c3b83;
+        color: white;
+        margin-top: 20px;
+    }
+</style>
+</head>
+
+<body>
+
+<!-- HEADER -->
+<header>
+    <h1>PowerFit Fitness Club</h1>
+    <p>Train Hard | Stay Fit | Live Healthy 💪🔥</p>
+</header>
+
+<!-- NAVIGATION -->
+<nav>
+    <a href="#classes">Class Schedule</a>
+    <a href="#trainers">Trainers</a>
+    <a href="#membership">Membership</a>
+    <a href="#blog">Fitness Blog</a>
+</nav>
+
+<main>
+
+<!-- CLASS SCHEDULE SECTION -->
+<section id="classes">
+    <h2>🏋️‍♂️ Class Schedule</h2>
+    <table>
+        <tr>
+            <th>Day</th>
+            <th>Class</th>
+            <th>Timing</th>
+            <th>Trainer</th>
+        </tr>
+        <tr>
+            <td>Monday</td>
+            <td>Cardio Blast</td>
+            <td>7 AM - 8 AM</td>
+            <td>Arjun</td>
+        </tr>
+        <tr>
+            <td>Wednesday</td>
+            <td>Yoga & Meditation</td>
+            <td>6 AM - 7 AM</td>
+            <td>Sara</td>
+        </tr>
+        <tr>
+            <td>Friday</td>
+            <td>Strength Training</td>
+            <td>6 PM - 7 PM</td>
+            <td>Ravi</td>
+        </tr>
+        <tr>
+            <td>Saturday</td>
+            <td>Zumba Dance</td>
+            <td>5 PM - 6 PM</td>
+            <td>Priya</td>
+        </tr>
+    </table>
+</section>
+
+<!-- TRAINER PROFILES SECTION -->
+<section id="trainers">
+    <h2>👨‍🏫 Meet Our Trainers</h2>
+
+    <div class="trainer">
+        <div class="trainer-box">Trainer Photo</div>
+        <strong>Arjun Verma (Cardio Expert)</strong>
+        <p>5+ years experience in high-intensity training.</p>
+    </div>
+
+    <div class="trainer">
+        <div class="trainer-box">Trainer Photo</div>
+        <strong>Sara Khan (Yoga Instructor)</strong>
+        <p>Certified yoga professional specialized in breathing techniques.</p>
+    </div>
+
+    <div class="trainer">
+        <div class="trainer-box">Trainer Photo</div>
+        <strong>Ravi Patel (Strength Coach)</strong>
+        <p>Expert in bodybuilding, weight training & diet planning.</p>
+    </div>
+</section>
+
+<!-- MEMBERSHIP PLANS SECTION -->
+<section id="membership">
+    <h2>💳 Membership Plans</h2>
+
+    <div class="plan">
+        <strong>Monthly Plan</strong> <span class="price">₹999</span>
+        <p>Unlimited access to all classes.</p>
+    </div>
+
+    <div class="plan">
+        <strong>Quarterly Plan</strong> <span class="price">₹2499</span>
+        <p>Includes diet consultation & personal trainer trial.</p>
+    </div>
+
+    <div class="plan">
+        <strong>Annual Plan</strong> <span class="price">₹7999</span>
+        <p>Free gym kit + Full diet & training plan.</p>
+    </div>
+</section>
+
+<!-- BLOG SECTION -->
+<section id="blog">
+    <h2>📚 Fitness Tips Blog</h2>
+
+    <div class="blog-box">
+        <h3>🔥 5 Benefits of Strength Training</h3>
+        <p>Improves posture, boosts metabolism, increases muscle strength, and more…</p>
+    </div>
+
+    <div class="blog-box">
+        <h3>🥗 Best Foods to Eat Before Workout</h3>
+        <p>Bananas, oats, peanut butter, and protein smoothies are great choices…</p>
+    </div>
+
+    <div class="blog-box">
+        <h3>🧘 Why Morning Yoga is Effective</h3>
+        <p>Boosts flexibility, reduces stress, and keeps you active all day…</p>
+    </div>
+
+</section>
+
+</main>
+
+<!-- FOOTER -->
+<footer>
+    © 2025 PowerFit Fitness Club | Student Project | Stay Fit 💪🔥
+</footer>
+
+</body>
+</html>
